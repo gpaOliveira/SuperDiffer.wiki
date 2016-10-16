@@ -101,7 +101,7 @@ Test cases to verify and document the Diff behavior on the controller and on the
 * **When** a diff is made asking for left and right of ID = 1
 * **Then** a 200 is retrieved
 * **And** the response json states that the size is different
-* **And** nothing changed on the databse
+* **And** the databse is empty
 
 > [**INTEGRATON_TESTS**] diff integration left right equal lenghts values method
 
@@ -109,7 +109,7 @@ Test cases to verify and document the Diff behavior on the controller and on the
 * **When** a diff is made asking for left and right of ID = 1
 * **Then** a 200 is retrieved
 * **And** the response json states that the size is different
-* **And** nothing changed on the databse
+* **And** the databse is empty
 
 > [**INTEGRATON_TESTS**] diff integration left right 1 diff on values method
 
@@ -117,12 +117,13 @@ Test cases to verify and document the Diff behavior on the controller and on the
 * **When** a diff is made asking for left and right of ID = 1
 * **Then** a 200 is retrieved
 * **And** the response json states that the size is different
-* **And** nothing changed on the databse
+* **And** that the databse is empty
 
 > [**INTEGRATON_TESTS**] diff integration left right 1 diff on other values method
 
 * **Given** left and right descriptors of ID = 1 are added, with different values
+* **And** they're all added to the databae
 * **When** a diff is made asking for left and right of ID = 2
 * **Then** a 200 is retrieved
 * **And** the response json states that the size is different
-* **And** nothing changed on the databse
+* **And** ID 2 data was removed from the database
